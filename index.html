@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Rizki Nugraha</title>
+    <meta name="description" content="Portfolio Rizki Nugraha - Web Developer & AI Engineer.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Efek Glow Interaktif -->
+    <div class="cursor-glow"></div>
+
+    <nav class="navbar">
+        <div class="logo">RIZKI.</div>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#keahlian">Keahlian</a></li>
+            <li><a href="#pengalaman">Pengalaman</a></li>
+            <li><a href="#portfolio">Karya</a></li>
+            <li><a href="#kontak" class="btn-outline">Kontak</a></li>
+            <li>
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <header id="beranda" class="hero section">
+        <div class="hero-content">
+            <h1 class="fade-in">Menciptakan Solusi Cerdas yang <span>Elegan</span></h1>
+            <p class="fade-in delay-1">Halo, saya Rizki Nugraha. Seorang Web Developer & AI Engineer yang berfokus pada pengalaman pengguna dan kecerdasan buatan.</p>
+            <div class="cta-group fade-in delay-2">
+                <a href="#portfolio" class="btn-primary">Lihat Karya Saya</a>
+                <a href="#tentang" class="btn-secondary">Lebih Lanjut</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="pencapaian" class="stats-section section" style="padding-top: 0; padding-bottom: var(--spacing-xl);">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-up">
+                    <h3 class="stat-number" data-target="3">0</h3>
+                    <p>Tahun Pengalaman</p>
+                </div>
+                <div class="stat-item fade-up delay-1">
+                    <h3 class="stat-number" data-target="25">0</h3>
+                    <p>Proyek Selesai</p>
+                </div>
+                <div class="stat-item fade-up delay-2">
+                    <h3 class="stat-number" data-target="15">0</h3>
+                    <p>Klien Bahagia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="about section bg-light">
+        <div class="container">
+            <h2 class="section-title fade-up">Tentang Saya</h2>
+            <div class="about-content fade-up delay-1">
+                <p>Saya adalah lulusan S1 Teknik Informatika dari Universitas Kuningan. Saya memiliki minat yang besar dalam mengeksplorasi teknologi terbaru untuk memecahkan masalah kompleks dengan cara yang sederhana dan efektif.</p>
+                <p>Keahlian utama saya memadukan <b>Web Development</b> dan <b>AI Engineering</b>. Saya dapat merancang antarmuka web yang modern dan interaktif, sekaligus mengintegrasikan model kecerdasan buatan untuk menciptakan solusi digital yang cerdas dan inovatif.</p>
+                <div class="about-cta" style="margin-top: 2rem;">
+                    <a href="assets/cv.pdf" download="CV_Rizki_Nugraha.pdf" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        Unduh CV Saya
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="services section">
+        <div class="container">
+            <h2 class="section-title fade-up">Layanan Profesional</h2>
+            <div class="services-grid">
+                <div class="service-card fade-up">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                    </div>
+                    <h3>Web Development</h3>
+                    <p>Pembuatan website modern, responsif, dan performa tinggi menggunakan React dan Next.js.</p>
+                </div>
+                <div class="service-card fade-up delay-1">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3>AI Solutions</h3>
+                    <p>Pengembangan Machine Learning dan Computer Vision untuk mengotomatisasi bisnis Anda.</p>
+                </div>
+                <div class="service-card fade-up delay-2">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Desain antarmuka pengguna yang intuitif dengan mengutamakan user experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="keahlian" class="skills section bg-light">
+        <div class="container">
+            <h2 class="section-title fade-up">Keahlian & Teknologi</h2>
+            <div class="skills-grid fade-up delay-1">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <ul class="skill-list">
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React.js & Next.js</li>
+                        <li>Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend & AI</h3>
+                    <ul class="skill-list">
+                        <li>Node.js & Express</li>
+                        <li>Python & Django</li>
+                        <li>TensorFlow & PyTorch</li>
+                        <li>PostgreSQL & MongoDB</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Lainnya</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>Docker & Kubernetes</li>
+                        <li>Figma & UI/UX</li>
+                        <li>Agile/Scrum</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pengalaman" class="experience section bg-light">
+        <div class="container">
+            <h2 class="section-title fade-up">Perjalanan Karir</h2>
+            <div class="timeline fade-up delay-1">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>AI Engineer</h3>
+                        <p class="timeline-company">Tech Innovators Inc. &bull; 2024 - Sekarang</p>
+                        <p>Mengembangkan dan mendeploy model Machine Learning untuk analisis prediktif. Bekerja sama dengan tim data science untuk meningkatkan akurasi sistem rekomendasi.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Fullstack Developer</h3>
+                        <p class="timeline-company">Startup Kreatif &bull; 2022 - 2024</p>
+                        <p>Merancang dan membangun aplikasi web interaktif untuk klien startup. Bertanggung jawab atas pengembangan frontend hingga arsitektur database backend.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Junior Web Developer</h3>
+                        <p class="timeline-company">Digital Agency &bull; 2020 - 2022</p>
+                        <p>Berkontribusi dalam pembuatan landing page responsif, memelihara website klien, dan melakukan optimasi SEO dasar untuk meningkatkan visibilitas mesin pencari.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio section">
+        <div class="container">
+            <h2 class="section-title fade-up">Karya Pilihan</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card fade-up delay-1">
+                    <div class="card-image">
+                        <img src="assets/images/project1.png" alt="Dashboard Modern Minimalis">
+                    </div>
+                    <div class="card-content">
+                        <h3>Dashboard Data Modern</h3>
+                        <p>Desain antarmuka dashboard dengan mode gelap dan aksen gradien hijau-biru yang menyegarkan. Dirancang untuk kejelasan dan analisis data yang efisien.</p>
+                        <a href="#" class="btn-text">Lihat Detail &rarr;</a>
+                    </div>
+                </div>
+                <div class="portfolio-card fade-up delay-2">
+                    <div class="card-image">
+                        <img src="assets/images/project2.png" alt="Aplikasi Kebugaran">
+                    </div>
+                    <div class="card-content">
+                        <h3>Mobile App Kebugaran</h3>
+                        <p>Aplikasi pelacak kesehatan dengan palet warna peach dan putih yang bersih. Memberikan nuansa positif, sehat, dan memotivasi pengguna.</p>
+                        <a href="#" class="btn-text">Lihat Detail &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimoni" class="testimonials section">
+        <div class="container">
+            <h2 class="section-title fade-up">Apa Kata Klien</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-up delay-1">
+                    <p class="testimonial-text">"Rizki mampu menerjemahkan visi kami menjadi produk digital yang luar biasa. Sangat profesional, komunikasi lancar, dan selesai tepat waktu!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AT</div>
+                        <div class="author-info">
+                            <h4>Ahmad Taruna</h4>
+                            <p>CEO, TechStartup</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card fade-up delay-2">
+                    <p class="testimonial-text">"Integrasi sistem AI yang dikerjakan sangat membantu efisiensi operasional tim kami. Kualitas kode sangat rapi dan mudah di-maintain."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SD</div>
+                        <div class="author-info">
+                            <h4>Siska Dewi</h4>
+                            <p>CTO, DataCorp</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="contact section bg-light">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info fade-up">
+                    <h2 class="section-title">Hubungi Saya</h2>
+                    <p>Saya selalu terbuka untuk mendiskusikan pekerjaan desain produk, pengembangan web, atau peluang kemitraan lainnya. Mari kita buat sesuatu yang luar biasa bersama.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h4>Email</h4>
+                            <a href="mailto:rizkinugraha331@gmail.com">rizkinugraha331@gmail.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <h4>Lokasi</h4>
+                            <p>Kuningan, Jawa Barat, Indonesia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container fade-up delay-1">
+                    <form class="contact-form" action="https://formsubmit.co/rizkinugraha331@gmail.com" method="POST">
+                        <!-- Pengaturan FormSubmit -->
+                        <input type="hidden" name="_subject" value="Pesan Baru dari Website Portofolio!">
+                        <input type="hidden" name="_template" value="table">
+                        
+                        <div class="form-group">
+                            <label for="name">Nama Lengkap</label>
+                            <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Alamat Email</label>
+                            <input type="email" id="email" name="email" placeholder="email@contoh.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Pesan Anda</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Ceritakan tentang proyek Anda..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer section bg-dark">
+        <div class="container footer-content">
+            <div class="footer-text">
+                <h2>Mari Berkolaborasi.</h2>
+                <p>Punya ide atau proyek impian? Mari kita wujudkan bersama.</p>
+                <a href="mailto:rizkinugraha331@gmail.com" class="email-link">rizkinugraha331@gmail.com</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/rizki-nugraha-7683a3206" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="#">Dribbble</a>
+                <a href="#">GitHub</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Rizki Nugraha. Didesain dengan penuh perhatian.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
